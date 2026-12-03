@@ -1,0 +1,80 @@
+# Student Records Cleaning and Standardisation
+
+## Project Overview
+This project focuses on cleaning and standardising a university student registration dataset using Microsoft Excel.
+
+The dataset contains inconsistent student records, including names, email addresses, department names, identification codes, and registration information.
+
+The objective was to transform the raw data into a clean, consistent, and analysis-ready format while preserving the original records.
+
+## Tools Used
+- Microsoft Excel
+
+## Excel Functions Applied
+
+**Text Cleaning and Standardisation**
+- TRIM
+- PROPER
+- UPPER
+- LOWER
+- SUBSTITUTE
+
+**Text Extraction**
+- LEFT
+- RIGHT
+- MID
+- LEN
+
+**Text Combination and Splitting**
+- CONCATENATE
+- CONCAT
+- TEXTJOIN
+- TEXTSPLIT
+- Ampersand (&)
+
+**Data Comparison and Uniqueness**
+- EXACT
+- UNIQUE
+
+**Formatting and Arrangement**
+- TEXT
+- TRANSPOSE
+
+**Date and Time Analysis**
+- MONTH
+- YEAR
+- HOUR
+- MINUTE
+
+## Project Tasks
+1. Cleaned and standardised student names, email addresses, departments, identification codes, and phone numbers.
+2. Extracted relevant information from student identification codes and names.
+3. Combined text fields to generate student identification and academic summaries.
+4. Split programme information and course lists into separate columns.
+5. Identified unique departments and academic levels.
+6. Compared text values to verify consistency.
+7. Standardised registration dates and check-in times.
+8. Extracted month, year, hour, and minute information.
+9. Transposed unique department and academic level lists.
+
+## Workbook Structure
+- **Raw Data:** Original, unmodified dataset.
+- **Cleaned Data:** Standardised student records.
+- **Text Analysis:** Extracted, combined, and split information.
+- **Date & Time Analysis:** Date and time transformations.
+- **Summary:** Unique values and summary observations.
+
+## Key Learning Outcomes
+- Practical application of Excel text functions.
+- Data cleaning and standardisation.
+- Text extraction and transformation.
+- Working with dates and time values.
+- Preparing datasets for further analysis.
+
+## Project File
+The completed Excel workbook is available in this repository.
+
+---
+
+**Training:** TS Academy  
+**Assignment:** Excel Practical Assignment 002
